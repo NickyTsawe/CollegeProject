@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Code Scanner</title>
+    <style>
+        h1{
+            text-align:center;
+            font-size: 50px;
+        }
+
+        img{
+            display: block;
+            margin: auto;
+        }
+    </style>
+<script>
+    const SERVER_IP = "{{ host_url }}";
+
+    function checkForQRUpdate() {
+        fetch(`${SERVER_IP}/check_qr_update`)
+            .then(response => response.json())
+            .then(data => {
+                const imgEl = document.querySelector("img");
+                if (data.qr_path !== imgEl.src) {
+                    imgEl.src = data.qr_path;
+                }
+            })
+            .catch(err => {
+                console.error("Failed to fetch QR update:", err);
+            });
+    }
+
+    setInterval(checkForQRUpdate, 2000);
+</script>
+
+
+
+</head>
+<body>
+    <h1>Scan the QR Code</h1>
+    <img src="{{ qr_path }}" alt="QR Code">
+</body>
+</html>

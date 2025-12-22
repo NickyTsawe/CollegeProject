@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generate Certificate</title>
+</head>
+<body>
+    <h2>Certificate for {{ name }}</h2>
+    <img src="{{ output_path }}" alt="Certificate" style="max-width: 100%; height: auto;">
+    
+    <div>
+        <!-- Button to Download the certificate -->
+        <a href="/download-certificate/{{ user_id }}">
+            <button>Download Certificate</button>
+        </a>
+        
+        <!-- Button to Send the certificate via email -->
+        <a href="/send-certificate/{{ user_id }}">
+            <button>Send Certificate</button>
+        </a>
+    </div>
+</body>
+</html>

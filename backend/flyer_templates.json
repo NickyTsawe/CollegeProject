@@ -1,0 +1,151 @@
+{
+  "template1": {
+    "image": "templates/flyer1.png",
+    "coordinates": {
+      "topic": [350, 550],
+      "guest_name": [450, 850],
+      "date": [150, 1200],
+      "time": [850, 1200],
+      "venue": [600, 1400]
+    },
+    "font_size": {
+      "topic": 100,
+      "guest_name": 70,
+      "date": 70,
+      "time": 70,
+      "venue": 70
+    },
+    "color": {
+      "topic": "#000000",
+      "guest_name": "#000000",
+      "date": "#000000",
+      "time": "#000000",
+      "venue": "#000000"
+    },
+    "font_style": {
+      "topic": "templates/arial_bold.ttf",
+      "guest_name": "templates/arial_bold.ttf"
+    }
+  },
+  "template2": {
+    "image": "templates/flyer2.png",
+    "coordinates": {
+      "topic": [116, 202],
+      "guest_name": [161, 1250],
+      "date": [190, 1755],
+      "time": [190, 1670],
+      "venue": [190, 1840]
+    },
+    "font_size": {
+      "topic": 100,
+      "guest_name": 70,
+      "date": 40,
+      "time": 40,
+      "venue": 40
+    },
+    "color": {
+      "topic": "#FFFFFF",
+      "guest_name": "#000000",
+      "date": "#FFFFFF",
+      "time": "#FFFFFF",
+      "venue": "#FFFFFF"
+    },
+    "font_style": {
+      "topic": "templates/arial_bold.ttf",
+      "guest_name": "templates/arial_bold.ttf"
+    }
+  },
+  "template3": {
+    "image": "templates/flyer3.png",
+    "coordinates": {
+      "topic": [80, 1100],
+      "venue": [100, 1452],
+      "date": [100, 1380],
+      "time": [450, 1380],
+      "guest_name": [150, 1620]
+    },
+    "font_size": {
+      "topic": 70,
+      "venue": 40,
+      "date": 40,
+      "time": 40,
+      "guest_name": 50
+    },
+    "color": {
+      "topic": "#FFFFFF",
+      "date": "#FFFFFF",
+      "time": "#FFFFFF",
+      "venue": "#FFFFFF",
+      "guest_name": "#FFFFFF"
+    },
+    "font_style": {
+      "topic": "templates/arial_bold.ttf",
+      "time": "templates/arial_bold.ttf",
+      "venue": "templates/arial_bold.ttf",
+      "guest_name": "templates/arial_bold.ttf",
+      "date": "templates/arial_bold.ttf"
+    }
+  },
+  "template4": {
+    "image": "templates/flyer4.png",
+    "coordinates": {
+      "topic": [640, 350],
+      "guest_name": [1000, 870],
+      "date": [900, 1180],
+      "time": [900, 1220],
+      "venue": [900, 1260]
+    },
+    "font_size": {
+      "topic": 90,
+      "guest_name": 50,
+      "date": 30,
+      "time": 30,
+      "venue": 30
+    },
+    "color": {
+      "topic": "#000000",
+      "guest_name": "#000000",
+      "date": "#000000",
+      "time": "#000000",
+      "venue": "#000000"
+    },
+    "font_style": {
+      "topic": "templates/arial_bold.ttf",
+      "guest_name": "templates/arial_bold.ttf",
+      "date": "templates/arial_bold.ttf",
+      "time": "templates/arial_bold.ttf",
+      "venue": "templates/arial_bold.ttf"
+    }
+  },
+  "template5": {
+    "image": "templates/flyer5.png",
+    "coordinates": {
+      "topic": [287, 300],
+      "guest_name": [350, 1400],
+      "date": [171, 1100],
+      "time": [171, 1180],
+      "venue": [350, 1600]
+    },
+    "font_size": {
+      "topic": 100,
+      "guest_name": 60,
+      "date": 50,
+      "time": 50,
+      "venue": 50
+    },
+    "color": {
+      "topic": "#654321",
+      "guest_name": "#654321",
+      "date": "#FFFFFF",
+      "time": "#FFFFFF",
+      "venue": "#654321"
+    },
+    "font_style": {
+      "topic": "templates/arial_bold.ttf",
+      "guest_name": "templates/arial_bold.ttf",
+      "date": "templates/arial_bold.ttf",
+      "time": "templates/arial_bold.ttf",
+      "venue": "templates/arial_bold.ttf"
+    }
+  }
+}
